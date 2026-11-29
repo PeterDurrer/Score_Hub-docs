@@ -133,7 +133,9 @@ Verbrauchte und verschriebene Blätter sind damit nicht automatisch zurückgegeb
 
 Ein zurückgegebenes, unbenutztes Blatt ohne Resultatzuordnung kann mit einer neuen **Versand**-Buchung erneut an denselben oder einen anderen Verein vergeben werden. Die bisherigen Versand- und Rückversandbuchungen bleiben erhalten und geschützt. Die Nummer gehört danach dem neuen empfangenden Verein; erst dieser neue Versand macht sie wieder für die Resultaterfassung verfügbar. Verbrauchte, verschriebene oder fehlende Blätter können nicht erneut versandt werden.
 
-Versandbuchungen mit verbrauchten, verschriebenen, fehlenden oder zurückgesandten Nummern sowie erfasste Rückversandbuchungen sind gegen nachträgliches Ändern und Löschen geschützt. Bei einer falschen geschützten Buchung wenden Sie sich an die Administration; legen Sie keine Gegenbuchung mit fremden Nummern an.
+Eine fehlerhafte Rücksendung kann die Wettkampf- oder Systemadministration unter **Standblattbuchungen** mit **Löschen** aufheben, solange keine ihrer Nummern erneut versandt wurde. Die gesamte Buchung wird gelöscht, nicht nur einzelne Nummern. Die Nummern bleiben dem ursprünglichen Verein zugeordnet; Status und Resultate bleiben erhalten. Anschliessend können Resultatnummern korrigiert und die tatsächlich zurückgegebenen Blätter erneut zurückgebucht werden.
+
+Wurde auch nur eine Nummer erneut versandt, ist das Löschen der ganzen Rücksendung gesperrt. Versandbuchungen mit verbrauchten, verschriebenen, fehlenden oder zurückgesandten Nummern bleiben ebenfalls geschützt. Bei einer falschen geschützten Buchung wenden Sie sich an die Administration; legen Sie keine Gegenbuchung mit fremden Nummern an.
 
 ## 6. Statistik und Abschlusskontrolle
 

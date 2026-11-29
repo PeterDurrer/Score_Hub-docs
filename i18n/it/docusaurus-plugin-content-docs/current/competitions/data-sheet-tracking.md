@@ -133,7 +133,9 @@ I fogli utilizzati o compilati male non risultano restituiti automaticamente. Se
 
 Un foglio restituito, inutilizzato e senza risultato associato può essere assegnato nuovamente alla stessa società o a un'altra società con una nuova registrazione **Invio**. Le precedenti registrazioni di invio e restituzione vengono conservate e protette. Il numero appartiene poi alla nuova società destinataria; solo questo nuovo invio lo rende nuovamente disponibile per inserire un risultato. I fogli utilizzati, compilati male o mancanti non possono essere inviati nuovamente.
 
-Le registrazioni di invio con numeri utilizzati, compilati male, mancanti o già restituiti e le registrazioni di restituzione salvate non possono essere modificate o eliminate successivamente. In caso di registrazione protetta errata, contatta l'amministrazione; non creare una registrazione compensativa con numeri di un'altra società.
+L'amministrazione della competizione o di sistema può annullare una restituzione errata con **Elimina** nei movimenti delle schede di tiro, purché nessuno dei numeri sia stato spedito nuovamente. Viene eliminata l'intera registrazione, non solo singoli numeri. I numeri restano assegnati alla società originaria; stati e risultati vengono conservati. È quindi possibile correggere i numeri dei risultati e registrare nuovamente i fogli effettivamente restituiti.
+
+Se anche un solo numero è stato spedito nuovamente, l'eliminazione dell'intera restituzione è bloccata. Restano protette anche le registrazioni di invio con numeri utilizzati, compilati male, mancanti o già restituiti. In caso di registrazione protetta errata, contatta l'amministrazione; non creare una registrazione compensativa con numeri di un'altra società.
 
 ## 6. Statistiche e controllo finale
 

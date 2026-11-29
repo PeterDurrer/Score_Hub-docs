@@ -133,7 +133,9 @@ Les feuilles consommées ou mal remplies ne sont pas automatiquement considéré
 
 Une feuille retournée, inutilisée et sans résultat associé peut être attribuée à nouveau au même club ou à un autre club avec une nouvelle écriture **Envoi**. Les écritures d’envoi et de retour précédentes sont conservées et protégées. Le numéro appartient ensuite au nouveau club destinataire ; seul ce nouvel envoi le rend à nouveau disponible pour saisir un résultat. Les feuilles consommées, mal remplies ou manquantes ne peuvent pas être envoyées à nouveau.
 
-Les écritures d’envoi contenant des numéros consommés, mal remplis, manquants ou retournés, ainsi que les écritures de retour enregistrées, ne peuvent plus être modifiées ni supprimées. En cas d’erreur dans une écriture protégée, contactez l’administration ; ne créez pas de contre-écriture avec des numéros appartenant à un autre club.
+L’administration du concours ou du système peut annuler un retour erroné avec **Supprimer** dans les mouvements des cartes de tir, tant qu’aucun des numéros n’a été réexpédié. L’écriture entière est supprimée, pas seulement certains numéros. Les numéros restent attribués au club d’origine ; leurs statuts et les résultats sont conservés. Les numéros des résultats peuvent ensuite être corrigés et les feuilles effectivement retournées enregistrées à nouveau.
+
+Si un seul numéro a été réexpédié, la suppression de tout le retour est bloquée. Les écritures d’envoi contenant des numéros consommés, mal remplis, manquants ou retournés restent également protégées. En cas d’erreur dans une écriture protégée, contactez l’administration ; ne créez pas de contre-écriture avec des numéros appartenant à un autre club.
 
 ## 6. Statistiques et vérification finale
 
