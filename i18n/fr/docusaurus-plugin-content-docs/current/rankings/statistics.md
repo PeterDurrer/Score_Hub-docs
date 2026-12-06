@@ -24,11 +24,21 @@ Lorsque le [suivi des feuilles de stand](../competitions/data-sheet-tracking.md)
 
 Si l’option **Décompte au format PDF** est activée, le document reprend les quantités filtrées par club, y compris les cartes retournées vierges. Les listes de numéros ne sont pas imprimées.
 
-Sans suivi des numéros, les écritures de quantités n’indiquent pas le statut des feuilles. Le PDF affiche donc la quantité retournée sous **Cartes retournées (sans statut)**.
+Sans suivi des numéros, les écritures de quantités n’indiquent pas le statut des feuilles. Le PDF affiche donc la quantité retournée sous **Cartes retournées (sans statut)** et séparément la quantité enregistrée manuellement comme consommée ; celle-ci ne correspond pas au nombre de feuilles mal remplies.
 
 ## Sortie PDF
 
 Si la page propose une action PDF, vérifiez la sélection et les filtres avant de créer le fichier. Pour d’autres analyses, utilisez les résultats sous-jacents ou contactez l’administration du concours.
+
+Le décompte PDF présente d’abord les statistiques. Avec les munitions, les **Participations** et les **Cartes de tir** sont côte à côte, suivies des **Récompenses** et des **Munitions**. Sans bloc de munitions, les participations, cartes et récompenses figurent sur une même ligne. Les feuilles manquantes et mal remplies figurent avec leur quantité, leur prix unitaire et leur montant dans le bloc des cartes. Le récapitulatif distingue les coûts de participation et de cartes. **Vierges / retournées** correspond aux retours effectivement enregistrés, pas à un solde calculé.
+
+La quantité de récompenses compte les résultats sélectionnés auxquels une récompense est attribuée. Pour chaque récompense, le type de décompte et le montant par pièce définis dans la configuration du concours s’appliquent :
+
+- **Commande** indique seulement la quantité et ne modifie pas le montant dû. Si toutes les récompenses sont des commandes, aucun total financier n’apparaît dans leur bloc.
+- **Coûts** sont à la charge du club : quantité × montant est ajouté.
+- **Rémunération** est un avoir pour le club : quantité × montant est déduit.
+
+Les positions détaillent le type et le montant ; le récapitulatif indique le montant net des récompenses. Selon le solde final, il indique **À payer**, **Avoir en faveur du club** ou, si le solde est nul, **Total général**. Une récompense attribuée ne prouve pas son expédition ou sa livraison. Les modifications de configuration s’appliquent aux PDF créés ensuite.
 
 ## Lot de PDF dans un ZIP
 

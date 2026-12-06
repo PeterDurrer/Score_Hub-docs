@@ -25,11 +25,21 @@ Se il [tracciamento dei fogli di stand](../competitions/data-sheet-tracking.md) 
 
 Se è disponibile **Contabilità in PDF**, la stampa include i conteggi filtrati per società, comprese le schede restituite vuote. Gli elenchi dei numeri non vengono stampati.
 
-Senza tracciamento dei numeri, le registrazioni per quantità non indicano lo stato dei fogli. Il PDF riporta quindi la quantità restituita come **Schede restituite (senza stato)**.
+Senza tracciamento dei numeri, le registrazioni per quantità non indicano lo stato dei fogli. Il PDF riporta quindi la quantità restituita come **Schede restituite (senza stato)** e separatamente la quantità registrata manualmente come consumata; quest’ultima non corrisponde al numero di fogli compilati male.
 
 ## Esportazione in PDF
 
 Se la pagina offre un'azione per generare un PDF, controlla la selezione e i filtri prima di creare il file. Per ulteriori analisi, usa i risultati sottostanti o rivolgiti all'amministrazione della competizione.
+
+Il PDF contabile mostra dapprima le statistiche. Se sono previste le munizioni, affianca **Partecipazioni** e **Schede di tiro**, seguite da **Riconoscimenti** e **Munizioni**. Senza il blocco munizioni, partecipazioni, schede e riconoscimenti sono affiancati sulla stessa riga. I fogli mancanti e compilati male compaiono nel blocco delle schede con quantità, prezzo unitario e importo. Il riepilogo distingue i costi delle partecipazioni da quelli delle schede. **Vuote / restituite** indica le restituzioni effettivamente registrate, non una rimanenza calcolata.
+
+La quantità di riconoscimenti conta i risultati selezionati a cui è stato assegnato un riconoscimento. Per ogni riconoscimento valgono il tipo di conteggio e l’importo unitario impostati nella competizione:
+
+- **Ordine** mostra solo la quantità e non modifica il conto. Se tutti i riconoscimenti sono ordini, nel relativo blocco non compare alcun totale monetario.
+- **Costi** sono a carico della società: quantità × importo viene aggiunto.
+- **Rimborso** è un credito per la società: quantità × importo viene sottratto.
+
+Le singole posizioni mostrano il tipo e l’importo; il riepilogo indica l’importo netto dei riconoscimenti. In base al saldo finale compare **Da pagare**, **Credito a favore della società** o, se il saldo è zero, **Totale complessivo**. Il riconoscimento assegnato non prova la spedizione o la consegna. Le modifiche alle impostazioni si applicano ai PDF creati successivamente.
 
 ## Lotto di PDF in uno ZIP
 

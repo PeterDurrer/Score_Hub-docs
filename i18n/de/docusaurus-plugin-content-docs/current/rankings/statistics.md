@@ -24,11 +24,21 @@ Bei aktiviertem [Standblatt-Tracking](../competitions/data-sheet-tracking.md) ze
 
 Wenn **Abrechnung als PDF** freigeschaltet ist, übernimmt der Ausdruck die vereinsgefilterten Standblatt-Anzahlen, einschliesslich **Standblätter leer/Retour**. Nummernlisten werden nicht gedruckt.
 
-Ohne Nummerntracking enthalten Mengenbuchungen keinen Blattstatus. Das PDF weist deshalb die gebuchte Rücksendemenge als **Standblätter Retour (ohne Status)** aus.
+Ohne Nummerntracking enthalten Mengenbuchungen keinen Blattstatus. Das PDF weist deshalb die gebuchte Rücksendemenge als **Standblätter Retour (ohne Status)** und die manuell als verbraucht gebuchte Menge separat aus; diese ist nicht die Anzahl verschriebener Blätter.
 
 ## PDF-Ausgabe
 
 Falls die Seite eine PDF-Aktion anbietet, kontrollieren Sie die Auswahl und Filter vor dem Erstellen der Datei. Für weitere Auswertungen verwenden Sie die zugrunde liegenden Resultate oder wenden Sie sich an die Wettkampfadministration.
+
+Das Abrechnungs-PDF zeigt zuerst die Statistik. Mit Munition folgen **Teilnahmen** und **Standblätter** nebeneinander, darunter **Auszeichnungen** und **Munition**. Ohne Munitionsblock stehen Teilnahmen, Standblätter und Auszeichnungen in einer Zeile. Fehlende und verschriebene Blätter stehen mit Anzahl, Stückpreis und Betrag direkt im Standblattblock. Die Zusammenfassung weist Teilnahme- und Standblattkosten getrennt aus. **Leer / Retour** ist der tatsächlich gebuchte Rücklauf und kein errechneter Restbestand.
+
+Die Auszeichnungsmenge zählt die ausgewählten Resultate mit zugewiesener Auszeichnung. Für jede Auszeichnung gelten die in der Wettkampfeinrichtung hinterlegte Abrechnungsart und der Betrag pro Stück:
+
+- **Bestellung** zeigt nur die Anzahl und verändert den Rechnungsbetrag nicht. Bei ausschliesslichen Bestellungen erscheint kein Betragstotal im Auszeichnungsblock.
+- **Kosten** belasten den Verein: Anzahl × Betrag wird addiert.
+- **Vergütung** schreibt dem Verein den Betrag gut: Anzahl × Betrag wird abgezogen.
+
+Die Einzelpositionen zeigen ihre Abrechnungsart und ihren Betrag; die Zusammenfassung weist den Nettobetrag der Auszeichnungen aus. Je nach Gesamtsaldo steht am Schluss **Zu bezahlen**, **Guthaben für den Verein** oder bei null **Gesamttotal**. Die Mengen belegen eine zugewiesene Auszeichnung, nicht deren Versand oder tatsächliche Lieferung. Änderungen der Abrechnungseinstellungen wirken sich auf neu erstellte PDFs aus.
 
 ## PDF-Batch als ZIP
 
