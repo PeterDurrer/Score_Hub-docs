@@ -23,7 +23,17 @@ In der Ranglistenkonfiguration können Sie für Auszeichnungen die normale Spalt
 
 ## Rangliste als PDF speichern
 
-Wenn für Ihre Rolle verfügbar, verwenden Sie die PDF-Aktion der Rangliste. Prüfen Sie vor dem Export die ausgewählte Kategorie und Filter. Weitere Exportformate wie Excel oder CSV werden in dieser Anleitung nicht vorausgesetzt.
+Wenn für Ihre Rolle verfügbar, verwenden Sie die PDF-Aktion der Rangliste. Prüfen Sie vor dem Export die ausgewählte Kategorie und Filter.
+
+## Einzelrangliste als Tabelle exportieren
+
+1. Wählen Sie die Kategorien und gegebenenfalls die Filter für Verein, Standort und Datum auf der Ranglistenseite.
+2. Klicken Sie bei einer Einzelrangliste auf **Rangliste exportieren**.
+3. Wählen Sie die gewünschten Spalten. Auch zusätzliche Resultatfelder stehen zur Verfügung.
+4. Optional öffnen Sie unter **Spaltenfilter** mehrere Spalten und wählen Textwerte oder einen Zahlen- beziehungsweise Datumsbereich. Verschiedene Spaltenfilter werden kombiniert; innerhalb einer Textspalte genügt einer der gewählten Werte. Ist kein Wert gewählt, werden alle berücksichtigt. Bei Schiessdaten und Probeschüssen über mehrere Runden genügt ein passender Wert.
+5. Wählen Sie CSV oder Excel und klicken Sie auf **Datei herunterladen**.
+
+Der Export enthält eine Zeile pro Ranglisteneintrag, auch ohne Auszeichnung. Mehrere Auszeichnungen stehen zusammen in der Auszeichnungsspalte. Die Seitenfilter wirken vor der Rangberechnung; die zusätzlichen Spaltenfilter schränken danach die exportierten Zeilen ein, ohne die Ränge neu zu nummerieren. Die Berechtigung für den eigenen Verein bleibt erhalten. Sind mehrere Kategorien ausgewählt, werden sie wie in der Ranglistenansicht zusammen ausgewertet.
 
 ## Mehrere Ranglisten als ZIP speichern
 

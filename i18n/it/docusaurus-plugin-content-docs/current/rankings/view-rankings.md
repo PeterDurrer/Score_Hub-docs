@@ -24,7 +24,17 @@ Nella configurazione della classifica puoi scegliere la colonna normale delle di
 
 ## Salvare una classifica in PDF
 
-Se disponibile per il tuo ruolo, usa l'azione PDF della classifica. Prima di esportare, controlla la categoria e i filtri selezionati. Questa guida non presuppone che siano disponibili altri formati di esportazione, come Excel o CSV.
+Se disponibile per il tuo ruolo, usa l'azione PDF della classifica. Prima di esportare, controlla la categoria e i filtri selezionati.
+
+## Esportare una classifica individuale come tabella
+
+1. Nella pagina delle classifiche seleziona le categorie e, se necessario, i filtri per società, poligono e data.
+2. Per una classifica individuale fai clic su **Esporta classifica**.
+3. Scegli le colonne desiderate, inclusi i campi aggiuntivi dei risultati.
+4. Facoltativamente, apri più **Filtri per colonna** e scegli valori testuali o un intervallo numerico o di date. I filtri di colonne diverse si combinano; per una colonna testuale basta uno dei valori selezionati. Senza selezione sono inclusi tutti i valori. Per date di tiro e colpi di prova di più manche basta un valore corrispondente.
+5. Scegli CSV o Excel e fai clic su **Scarica file**.
+
+Il file contiene una riga per ogni voce, anche senza distinzione. Più distinzioni appaiono insieme nella relativa colonna. I filtri della pagina si applicano prima del calcolo dei ranghi; i filtri aggiuntivi limitano poi le righe esportate senza rinumerare i ranghi. Le restrizioni alla propria società restano attive. Se sono selezionate più categorie, vengono valutate insieme come nella vista della classifica.
 
 ## Salvare più classifiche in ZIP
 

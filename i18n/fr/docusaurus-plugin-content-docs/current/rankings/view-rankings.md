@@ -23,7 +23,17 @@ Dans la configuration du classement, vous pouvez choisir la colonne normale des 
 
 ## Enregistrer un classement au format PDF
 
-Si votre rôle le permet, utilisez l’action PDF du classement. Avant l’exportation, vérifiez la catégorie sélectionnée et les filtres. Ce guide ne considère pas les autres formats d’export, tels qu’Excel ou CSV, comme disponibles.
+Si votre rôle le permet, utilisez l’action PDF du classement. Avant l’exportation, vérifiez la catégorie sélectionnée et les filtres.
+
+## Exporter un classement individuel en tableau
+
+1. Sur la page des classements, sélectionnez les catégories et, si nécessaire, les filtres de club, de site et de date.
+2. Pour un classement individuel, cliquez sur **Exporter le classement**.
+3. Choisissez les colonnes souhaitées, y compris les champs de résultats supplémentaires.
+4. Facultativement, ouvrez plusieurs **Filtres par colonne** et choisissez des valeurs textuelles ou un intervalle numérique ou de dates. Les filtres de colonnes différentes se combinent ; pour une colonne de texte, une des valeurs sélectionnées suffit. Sans sélection, toutes les valeurs sont incluses. Pour les dates de tir et les coups d'essai de plusieurs manches, une valeur correspondante suffit.
+5. Choisissez CSV ou Excel, puis cliquez sur **Télécharger le fichier**.
+
+Le fichier contient une ligne par entrée, même sans distinction. Plusieurs distinctions figurent ensemble dans la colonne correspondante. Les filtres de la page s'appliquent avant le calcul des rangs ; les filtres supplémentaires limitent ensuite les lignes exportées sans renuméroter les rangs. Les restrictions au propre club restent actives. Si plusieurs catégories sont sélectionnées, elles sont évaluées ensemble comme dans la vue du classement.
 
 ## Enregistrer plusieurs classements en ZIP
 
